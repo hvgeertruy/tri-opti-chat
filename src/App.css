@@ -1,38 +1,39 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+  background-color: var(--lux-color-wit);
+  color: var(--lux-color-zwart);
 }
 
 .App-header {
-  background-color: #282c34;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.chat-window {
+  height: 30vh;
+  width: 60vw;
+  margin: 1rem 0;
+  background-color: var(--lux-color-wit);
+  color: var(--lux-color-zwart);
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.button {
+  background-color: var(--lux-color-brand-default);
+  box-shadow: var(--moh-box-shadow-md);
+  color: var(--lux-color-wit);
+  border: none;
+  font-weight: var(--lux-font-weight-bold);
+  font-size: var(--lux-font-size-body-default);
+  line-height: var(--lux-line-height-body-default);
+  align-items: center;
+  border-radius: var(--lux-border-radius-default);
+  cursor: pointer;
+  display: flex;
+  font-size: var(--lux-font-size-large-scale-sm);
+  gap: var(--lux-space-100);
+  padding: var(--lux-space-150) var(--lux-space-200);
+  width: fit-content;
 }

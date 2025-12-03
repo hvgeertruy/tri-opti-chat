@@ -35,5 +35,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@lux-design-system/components-react": "^1.2.2",
+    "@lux-design-system/design-tokens": "^2.2.0"
   }
 }
